@@ -2,6 +2,8 @@
 PDFの編集ができます。
 ローカル環境で動作します。
 
+<img width="386" height="274" alt="Image" src="https://github.com/user-attachments/assets/af5de2cd-e15c-42cf-9925-d302bfc19c65" />
+
 ## 動作環境
 - Python 3.10以上推奨
 - 必要なライブラリは `requirements.txt` に記載
